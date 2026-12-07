@@ -1,0 +1,2 @@
+# jurnalengkapsaya
+stttt
